@@ -1,2 +1,2 @@
-# Tnpsc-pyq
-Tnpsc 2026
+# Master
+Tnpsc
